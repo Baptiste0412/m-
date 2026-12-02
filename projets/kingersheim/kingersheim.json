@@ -1,173 +1,229 @@
 {
   "title": "Kingersheim",
   "slug": "extension-kingersheim",
-  "category": "Habiter",
+  "categorie": "habiter [logements]",
   "code": "0810",
-  "subtitle": "Extension d'une maison de mineur · Cité jardin de Kingersheim, Haut-Rhin · 2009",
-  "location": "Kingersheim – Haut-Rhin – Alsace",
   "seo": {
     "metaTitle": "Extension bois à Kingersheim – m+ architecture urbanisme",
     "metaDescription": "Un séjour de 42 m² en bois de Mélèze des Vosges prolonge une ancienne maison de mineur de la cité jardin de Kingersheim, entre saule pleureur et bois."
   },
-  "cover": {
-    "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-hero.webp",
-    "file": "img-kingersheim-hero.webp",
-    "alt": "L'angle de l'extension en bardage Mélèze sous le saule pleureur",
-    "fit": "cover"
-  },
-  "intro": {
-    "category": "Habiter",
-    "title": "Kingersheim",
+  "carte": {
+    "etiquette": "habiter [logements]",
+    "titre": "Kingersheim",
     "image": {
       "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-hero.webp",
       "file": "img-kingersheim-hero.webp",
       "alt": "L'angle de l'extension en bardage Mélèze sous le saule pleureur",
-      "fit": "cover"
-    },
-    "infos": [
-      {
-        "label": "Maîtrise d'ouvrage",
-        "value": "Commande privée"
-      },
-      {
-        "label": "Étude",
-        "value": "Mission complète"
-      },
-      {
-        "label": "Surfaces",
-        "value": "Existant 123 m² · projet 42 m² · volume créé 95 m³"
-      },
-      {
-        "label": "Coût",
-        "value": "40 000 euros HT"
-      },
-      {
-        "label": "Chantier",
-        "value": "Printemps 2009"
-      }
-    ]
-  },
-  "quote": {
-    "text": "« Face à ces essences élancées, les 3 baies fixes ponctuent le séjour comme 3 estampes japonaises. »",
-    "subtext": "La construction ne fait que revêtir l'habit local, à savoir un Mélèze des Vosges."
-  },
-  "media": {
-    "image": {
-      "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-perspective.webp",
-      "file": "img-kingersheim-perspective.webp",
-      "alt": "Perspective de l'extension dans le jardin, sous le saule",
-      "fit": "cover"
-    },
-    "caption": "Le séjour vient en prolongement de la maison existante",
-    "fullWidthImage": {
-      "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-fenetre.webp",
-      "file": "img-kingersheim-fenetre.webp",
-      "alt": "Cadrage d'une baie dans le bardage en Mélèze",
+      "caption": "L'angle de l'extension en bardage Mélèze sous le saule pleureur",
       "fit": "cover"
     }
   },
-  "sections": [
+  "header": {
+    "etiquette": "habiter [logements]",
+    "titre": "Kingersheim",
+    "image": {
+      "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-hero.webp",
+      "file": "img-kingersheim-hero.webp",
+      "alt": "L'angle de l'extension en bardage Mélèze sous le saule pleureur",
+      "caption": "L'angle de l'extension en bardage Mélèze sous le saule pleureur",
+      "fit": "cover"
+    }
+  },
+  "blocks": [
     {
-      "type": "content",
+      "block": "Fiche projet",
+      "items": [
+        {
+          "label": "Maîtrise d'ouvrage",
+          "value": "Commande privée"
+        },
+        {
+          "label": "Étude",
+          "value": "Mission complète"
+        },
+        {
+          "label": "Surfaces",
+          "value": "Existant 123 m² · projet 42 m² · volume créé 95 m³"
+        },
+        {
+          "label": "Coût",
+          "value": "40 000 euros HT"
+        },
+        {
+          "label": "Chantier",
+          "value": "Printemps 2009"
+        }
+      ]
+    },
+    {
+      "block": "Citation et introduction",
+      "quote": "« Face à ces essences élancées, les 3 baies fixes ponctuent le séjour comme 3 estampes japonaises. »",
+      "intro": "La construction ne fait que revêtir l'habit local, à savoir un Mélèze des Vosges."
+    },
+    {
+      "block": "Vidéo du projet",
+      "video": null,
+      "images": [
+        {
+          "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-perspective.webp",
+          "file": "img-kingersheim-perspective.webp",
+          "alt": "Perspective de l'extension dans le jardin, sous le saule",
+          "caption": "Le séjour vient en prolongement de la maison existante",
+          "fit": "cover"
+        }
+      ]
+    },
+    {
+      "block": "Texte",
       "title": "Le contexte",
       "paragraphs": [
         "Cette ancienne maison de mineur de la cité jardin de Kingersheim fut acquise avec une parcelle mitoyenne composée d'un bois aux essences variées.",
         "La demande première était d'agrandir la maison aux dimensions réduites pour accueillir une famille de 5 personnes. L'extension créée serait alors cette pièce de vie commune; un séjour partagé par tous."
+      ],
+      "chiffres": [
+        {
+          "value": "5",
+          "label": "personnes dans la famille"
+        },
+        {
+          "value": "42 m²",
+          "label": "de séjour créé"
+        }
       ]
     },
     {
-      "type": "content",
+      "block": "Texte",
       "title": "Parti architectural général",
       "paragraphs": [
         "L'implantation et le volume du séjour viennent naturellement en prolongement de l'existant, en conservant un niveau de plancher qui domine le terrain et venant s'appuyer sur la limite parcellaire est. La forme trapézoïdale du plan découle ainsi du découpage parcellaire pré-existant.",
         "Les orientations et différents cadrages furent déterminés en relation directe avec le site."
+      ],
+      "chiffres": []
+    },
+    {
+      "block": "Croquis",
+      "images": [
+        {
+          "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-axo-01.webp",
+          "file": "img-kingersheim-axo-01.webp",
+          "alt": "Axonométrie : la maison existante",
+          "caption": "La maison existante",
+          "fit": "contain"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-axo-02.webp",
+          "file": "img-kingersheim-axo-02.webp",
+          "alt": "Axonométrie : implantation de l'extension",
+          "caption": "Implantation de l'extension",
+          "fit": "contain"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-axo-03.webp",
+          "file": "img-kingersheim-axo-03.webp",
+          "alt": "Axonométrie : le volume du séjour",
+          "caption": "Le volume du séjour",
+          "fit": "contain"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-axo-04.webp",
+          "file": "img-kingersheim-axo-04.webp",
+          "alt": "Axonométrie de l'extension et de ses baies",
+          "caption": "Les baies",
+          "fit": "contain"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-axo-05.webp",
+          "file": "img-kingersheim-axo-05.webp",
+          "alt": "Axonométrie : la vêture bois",
+          "caption": "La vêture bois",
+          "fit": "contain"
+        }
       ]
     },
     {
-      "type": "gallery",
-      "left": {
-        "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-saule.webp",
-        "file": "img-kingersheim-saule.webp",
-        "alt": "La grande baie et le saule pleureur",
-        "fit": "cover"
-      },
-      "right": {
-        "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-coupe.webp",
-        "file": "img-kingersheim-coupe.webp",
-        "alt": "Perspective intérieure du séjour et détail constructif",
-        "fit": "contain"
-      },
-      "large": {
-        "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-volume.webp",
-        "file": "img-kingersheim-volume.webp",
-        "alt": "Le volume de l'extension accolé à la maison",
-        "fit": "contain"
-      }
+      "block": "Plans et coupe",
+      "images": [
+        {
+          "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-plan-masse.webp",
+          "file": "img-kingersheim-plan-masse.webp",
+          "alt": "Plan de situation dans la cité jardin",
+          "caption": "Plan de situation dans la cité jardin",
+          "fit": "contain"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-coupe.webp",
+          "file": "img-kingersheim-coupe.webp",
+          "alt": "Perspective intérieure du séjour et détail constructif",
+          "caption": "Perspective intérieure et détail constructif",
+          "fit": "contain"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-volume.webp",
+          "file": "img-kingersheim-volume.webp",
+          "alt": "Le volume de l'extension accolé à la maison",
+          "caption": "Le volume accolé à la maison",
+          "fit": "contain"
+        }
+      ]
     },
     {
-      "type": "content",
+      "block": "Galerie photos",
+      "images": [
+        {
+          "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-fenetre.webp",
+          "file": "img-kingersheim-fenetre.webp",
+          "alt": "Cadrage d'une baie dans le bardage en Mélèze",
+          "caption": "Cadrage d'une baie dans le bardage en Mélèze",
+          "fit": "cover"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-saule.webp",
+          "file": "img-kingersheim-saule.webp",
+          "alt": "La grande baie et le saule pleureur",
+          "caption": "La grande baie sous le saule pleureur",
+          "fit": "cover"
+        }
+      ]
+    },
+    {
+      "block": "Texte",
       "title": "Des cadrages sur le site",
       "paragraphs": [
         "La façade sud composée d'une baie coulissante de grande dimension absorbe l'apport énergétique du soleil en hiver tout en ouvrant une large vue vers le cœur de la cité jardin. Le soleil d'été atteint difficilement la façade protégée par un majestueux saule pleureur.",
         "La façade nord est, au linéaire limité, est percée d'une petite fenêtre qui se réduit à sa fonction d'ouvrant pour ventiler la pièce. Minimiser les ouvertures au nord préserve la construction des déperditions thermiques et maintient l'intimité de la pièce vis à vis de l'activité de la rue."
-      ]
+      ],
+      "chiffres": []
     },
     {
-      "type": "gallery",
-      "left": {
-        "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-axo-01.webp",
-        "file": "img-kingersheim-axo-01.webp",
-        "alt": "Axonométrie : la maison existante",
-        "fit": "contain"
-      },
-      "right": {
-        "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-axo-02.webp",
-        "file": "img-kingersheim-axo-02.webp",
-        "alt": "Axonométrie : implantation de l'extension",
-        "fit": "contain"
-      },
-      "large": {
-        "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-axo-04.webp",
-        "file": "img-kingersheim-axo-04.webp",
-        "alt": "Axonométrie de l'extension et de ses baies",
-        "fit": "contain"
-      }
-    },
-    {
-      "type": "content",
+      "block": "Texte",
       "title": "Trois estampes japonaises",
       "paragraphs": [
         "Le bois qui se dresse devant la façade est, a déterminé le format des baies. Ainsi face à ces essences élancées les 3 baies fixes ponctuent le séjour comme 3 estampes japonaises qui donne à voir une nature changeante."
+      ],
+      "chiffres": [
+        {
+          "value": "3",
+          "label": "baies fixes face au bois"
+        }
       ]
     },
     {
-      "type": "content",
+      "block": "Texte",
       "title": "Une démarche environnementale",
       "paragraphs": [
         "Le projet s'inscrit dans une démarche environnementale soucieuse de l'in-situ : orientation / exposition aux vents dominants / choix des matériaux. Ainsi pour créer un équilibre énergétique le choix des matériaux se porte sur un alliage socle en béton (forte inertie) et structure légère en bois.",
         "La construction ne fait que revêtir l'habit local, à savoir un Mélèze des Vosges."
+      ],
+      "chiffres": [
+        {
+          "value": "95 m³",
+          "label": "de volume créé"
+        },
+        {
+          "value": "40 000 €",
+          "label": "HT"
+        }
       ]
-    },
-    {
-      "type": "gallery",
-      "left": {
-        "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-axo-03.webp",
-        "file": "img-kingersheim-axo-03.webp",
-        "alt": "Axonométrie : le volume du séjour",
-        "fit": "contain"
-      },
-      "right": {
-        "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-axo-05.webp",
-        "file": "img-kingersheim-axo-05.webp",
-        "alt": "Axonométrie : la vêture bois",
-        "fit": "contain"
-      },
-      "large": {
-        "src": "https://raw.githubusercontent.com/Baptiste0412/m-/main/projets/kingersheim/images/img-kingersheim-plan-masse.webp",
-        "file": "img-kingersheim-plan-masse.webp",
-        "alt": "Plan de situation dans la cité jardin",
-        "fit": "contain"
-      }
     }
   ]
 }
